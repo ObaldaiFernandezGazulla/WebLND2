@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dronix - Tecnología que eleva tu visión</title>
+
+  <!-- Permitted icon library (Font Awesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+
+  <!-- =====================
+       HEADER
+       ===================== -->
+  <!-- Main header of the website: logo + navigation -->
+  <header id="site-header" class="site-header">
+    <div class="header-left">
+      <div class="logo">DRONIX</div>
+      <div class="tagline">Tecnología que eleva tu visión</div>
+    </div>
+
+    <!-- Menu links (anchors to sections) -->
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="#hero">Inicio</a>
+      <a class="nav-link" href="#services">Servicios</a>
+      <a class="nav-link" href="#gallery">Galería</a>
+      <a class="nav-link" href="#contact">Contacto</a>
+      <a class="nav-link" href="#inventory">Inventario</a>
+    </nav>
+  </header>
+
+  <!-- =====================
+       MAIN
+       ===================== -->
+  <main>
+
+    <!-- HERO: short presentation -->
+    <section id="hero" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Dronix</h2>
+          <div class="section-decorator"></div>
+        </div>
+
+        <div class="section-content hero-content">
+          <h1 class="hero-title">Innovación en drones para fotografía aérea y soluciones inteligentes.</h1>
+          <p class="hero-subtitle">
+            Nuestros drones combinan tecnología avanzada con diseño robusto para todos los sectores:
+            ocio, industria y seguridad.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES: small cards with what the company offers -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Servicios</h2>
+          <div class="section-decorator"></div>
+        </div>
+
+        <div class="section-content">
+          <div class="services-grid">
+
+            <!-- Each article represents a service -->
+            <article class="service-card">
+              <!-- aria-hidden so that screen readers do not read the icon as text -->
+              <i class="fa-solid fa-drone service-icon" aria-hidden="true"></i>
+              <h3>Drones Profesionales</h3>
+              <p>Equipos avanzados para fotografía y vídeo profesional.</p>
+            </article>
+
+            <article class="service-card">
+              <i class="fa-solid fa-map service-icon" aria-hidden="true"></i>
+              <h3>Cartografía y GIS</h3>
+              <p>Mapas y modelos 3D precisos para obra, topografía y planificación.</p>
+            </article>
+
+            <article class="service-card">
+              <i class="fa-solid fa-gears service-icon" aria-hidden="true"></i>
+              <h3>Mantenimiento y Soporte</h3>
+              <p>Asistencia técnica y mantenimiento preventivo para tus drones.</p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY: 10 images -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Galería</h2>
+          <div class="section-decorator"></div>
+        </div>
+
+        <div class="section-content">
+
+          <!-- image grid, names: img/img1.png ... img/img10.png -->
+          <div class="gallery-grid">
+            <figure class="gallery-item"><img src="img/img1.png" alt="Foto 1"><figcaption>Foto 1</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img2.jpg" alt="Foto 2"><figcaption>Foto 2</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img3.jpg" alt="Foto 3"><figcaption>Foto 3</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img4.png" alt="Foto 4"><figcaption>Foto 4</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img5.png" alt="Foto 5"><figcaption>Foto 5</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img6.png" alt="Foto 6"><figcaption>Foto 6</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img7.png" alt="Foto 7"><figcaption>Foto 7</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img8.jpg" alt="Foto 8"><figcaption>Foto 8</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img9.png" alt="Foto 9"><figcaption>Foto 9</figcaption></figure>
+            <figure class="gallery-item"><img src="img/img10.png" alt="Foto 10"><figcaption>Foto 10</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT: main form. Validation in js/app.js -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Contacto</h2>
+          <div class="section-decorator"></div>
+        </div>
+
+        <div class="section-content">
+          <!-- novalidate because we validate with JavaScript -->
+          <form id="contact-form" class="contact-form" novalidate>
+            <label for="input-name">Nombre
+              <input id="input-name" name="name" type="text" placeholder="Tu nombre" />
+            </label>
+
+            <label for="input-email">Correo electrónico
+              <input id="input-email" name="email" type="email" placeholder="tucorreo@ejemplo.com" />
+            </label>
+
+            <label for="input-service">Servicio requerido
+              <select id="input-service" name="service">
+                <option value="">Selecciona un servicio</option>
+                <option value="inspection">Inspección</option>
+                <option value="mapping">Cartografía</option>
+                <option value="photography">Fotografía</option>
+              </select>
+            </label>
+
+            <label for="input-message">Mensaje
+              <textarea id="input-message" name="message" rows="4" placeholder="Describe tu proyecto"></textarea>
+            </label>
+
+            <button type="submit" class="btn-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Enviar
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVENTORY (CRUD) -->
+    <section id="inventory" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Inventario de Drones</h2>
+          <div class="section-decorator"></div>
+        </div>
+
+        <div class="section-content">
+          <!-- Form for creating a new drone -->
+          <form id="drone-form" class="drone-form" novalidate>
+            <label for="drone-name">Nombre del dron
+              <input id="drone-name" name="drone-name" type="text" placeholder="Ej: Flyox" />
+            </label>
+            <div class="drone-form-actions">
+              <button type="submit" class="btn-primary"><i class="fa-solid fa-plus" aria-hidden="true"></i> Añadir dron</button>
+            </div>
+          </form>
+
+          <!-- List showing drones (Read) -->
+          <div class="drone-list-container">
+            <h3 class="drone-list-title">Lista de drones</h3>
+            <div id="drone-list" class="drone-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="site-footer" class="site-footer">
+    <p>© <span id="year"></span> Dronix — Todos los derechos reservados.</p>
+    <p>Contacto: <a href="mailto:info@dronix.example">info@dronix.example</a></p>
+  </footer>
+
+  <!-- Main script -->
+  <script src="js/app.js"></script>
+</body>
+</html>
