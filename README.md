@@ -32,7 +32,10 @@ img10.png
 - `img/` (`img1.png` ... `img10.png`)
 
 ## Acknowledgements
-To Tiburcio, for his great wisdom, so that we can do things like this... (give me a 10) :)
+
+- Thanks to **Tibu** for his knowledge, dedication, and guidance during the project.  
+- Thanks to **W3Schools** for their clear tutorials and documentation that helped me understand HTML, CSS, and JavaScript better.  
+- Thanks to **EMEZETA** for the useful articles and web development resources that supported my learning process.
 
 ## Author
 Obal-dai Fernández Gazulla
